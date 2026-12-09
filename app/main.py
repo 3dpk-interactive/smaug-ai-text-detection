@@ -10,6 +10,10 @@ import torch
 
 from app.engine import smaug
 
+from datetime import datetime
+
+
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -60,6 +64,8 @@ async def analyze(request: AnalysisRequest) -> dict[str, Any]:
 
     try:
         result = await asyncio.to_thread(smaug.analyse_text, text)
+        now = datetime.now()
+        print(now.strftime("%H:%M:%S"))
         return {
             "success": True,
             "model": smaug.MODEL_ID,
