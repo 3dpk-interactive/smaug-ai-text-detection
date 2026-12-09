@@ -1,0 +1,1 @@
+PyTorch is intentionally installed separately by scripts/install.ps1 from the official CUDA 12.8 wheel index. This avoids accidentally installing a CPU-only PyTorch build from PyPI.

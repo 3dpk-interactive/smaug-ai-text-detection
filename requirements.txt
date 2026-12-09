@@ -1,0 +1,10 @@
+# Install CUDA-enabled PyTorch separately with scripts/install.ps1.
+# Smaug's model card specifies Transformers >= 5.23.
+transformers>=5.23
+accelerate>=1.10
+safetensors>=0.6
+numpy>=2.0
+fastapi>=0.115
+uvicorn[standard]>=0.34
+pydantic>=2.10
+huggingface_hub>=0.34
