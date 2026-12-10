@@ -1,8 +1,8 @@
 # smaug-ai-text-detection
 ai text detection using abacusai--Smaug-AI-Text-Detector-E4B
 
-###Installation
-##windows
+### Installation
+## windows
 
 requires Python.3.11
 
@@ -47,4 +47,4 @@ open and test the API
 
 
 
-###Usage
+### Usage
