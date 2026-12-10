@@ -11,7 +11,7 @@ requires Python.3.11
 cd into the downloaded directory, for example...
 
 ```powershell
-C:\AI\smaug-ai-text-detection
+cd C:\AI\smaug-ai-text-detection
 ```
 
 
