@@ -42,9 +42,9 @@ The first launch downloads and loads the model. Allow time for the approximately
 
 open and test the API
 
-[localhost:8000/docs](localhost:8000/docs)
+[localhost:8000/docs](http://localhost:8000/docs);
 
-[localhost:8000/health](localhost:8000/health)
+[localhost:8000/health](http://localhost:8000/health);
 
 
 
